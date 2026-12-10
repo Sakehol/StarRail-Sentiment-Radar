@@ -1,0 +1,576 @@
+{
+  "n": 552,
+  "n_post": 405,
+  "n_comment": 147,
+  "volume_w_total": 1338.36,
+  "sentiment": {
+    "count": {
+      "positive": 120,
+      "neutral": 384,
+      "negative": 48
+    },
+    "rate": {
+      "positive": 0.2174,
+      "neutral": 0.6957,
+      "negative": 0.087
+    },
+    "rate_w": {
+      "positive": 0.2728,
+      "neutral": 0.6274,
+      "negative": 0.0998
+    }
+  },
+  "nss": 0.1304,
+  "nss_w": 0.173,
+  "neg_rate": 0.087,
+  "neg_rate_w": 0.0998,
+  "avg_intensity": 1.61,
+  "neg_avg_intensity": 2.75,
+  "themes": [
+    {
+      "theme": "其他",
+      "n": 394,
+      "share": 0.7138,
+      "volume_w": 926.07,
+      "neg_n": 25,
+      "neg_rate": 0.0635,
+      "neg_rate_w": 0.0768,
+      "pos_rate": 0.1853,
+      "neg_share_of_all_neg": 0.5208,
+      "avg_intensity": 1.46,
+      "action": "不进入诉求分析"
+    },
+    {
+      "theme": "角色强度",
+      "n": 32,
+      "share": 0.058,
+      "volume_w": 79.28,
+      "neg_n": 10,
+      "neg_rate": 0.3125,
+      "neg_rate_w": 0.29,
+      "pos_rate": 0.4062,
+      "neg_share_of_all_neg": 0.2083,
+      "avg_intensity": 2.69,
+      "action": "版本平衡复盘 / 后续调整沟通节奏"
+    },
+    {
+      "theme": "玩法系统",
+      "n": 67,
+      "share": 0.1214,
+      "volume_w": 196.42,
+      "neg_n": 6,
+      "neg_rate": 0.0896,
+      "neg_rate_w": 0.0843,
+      "pos_rate": 0.2388,
+      "neg_share_of_all_neg": 0.125,
+      "avg_intensity": 1.67,
+      "action": "玩法调优优先级排序"
+    },
+    {
+      "theme": "活动福利",
+      "n": 10,
+      "share": 0.0181,
+      "volume_w": 31.63,
+      "neg_n": 3,
+      "neg_rate": 0.3,
+      "neg_rate_w": 0.3071,
+      "pos_rate": 0.1,
+      "neg_share_of_all_neg": 0.0625,
+      "avg_intensity": 1.9,
+      "action": "福利投放节奏 / 活动性价比校准"
+    },
+    {
+      "theme": "剧情叙事",
+      "n": 35,
+      "share": 0.0634,
+      "volume_w": 78.49,
+      "neg_n": 2,
+      "neg_rate": 0.0571,
+      "neg_rate_w": 0.113,
+      "pos_rate": 0.4286,
+      "neg_share_of_all_neg": 0.0417,
+      "avg_intensity": 2.23,
+      "action": "内容质量复盘 / 编剧与演出反馈"
+    },
+    {
+      "theme": "抽卡付费",
+      "n": 6,
+      "share": 0.0109,
+      "volume_w": 14.38,
+      "neg_n": 1,
+      "neg_rate": 0.1667,
+      "neg_rate_w": 0.0695,
+      "pos_rate": 0.3333,
+      "neg_share_of_all_neg": 0.0208,
+      "avg_intensity": 1.67,
+      "action": "商业化节奏 / 付费舆情风险预警"
+    },
+    {
+      "theme": "版本节奏",
+      "n": 1,
+      "share": 0.0018,
+      "volume_w": 3.3,
+      "neg_n": 1,
+      "neg_rate": 1.0,
+      "neg_rate_w": 1.0,
+      "pos_rate": 0.0,
+      "neg_share_of_all_neg": 0.0208,
+      "avg_intensity": 2.0,
+      "action": "版本节奏规划（星铁最高频痛点）"
+    },
+    {
+      "theme": "美术角色",
+      "n": 7,
+      "share": 0.0127,
+      "volume_w": 8.79,
+      "neg_n": 0,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0,
+      "pos_rate": 0.0,
+      "neg_share_of_all_neg": 0.0,
+      "avg_intensity": 1.0,
+      "action": "美术方向 / 商业化皮肤反馈"
+    }
+  ],
+  "trend": [
+    {
+      "date": "2026-09-28",
+      "n": 67,
+      "pos_rate": 0.2687,
+      "neg_rate": 0.0597,
+      "neg_rate_w": 0.0469
+    },
+    {
+      "date": "2026-09-29",
+      "n": 37,
+      "pos_rate": 0.2162,
+      "neg_rate": 0.1081,
+      "neg_rate_w": 0.0827
+    },
+    {
+      "date": "2026-09-30",
+      "n": 23,
+      "pos_rate": 0.2174,
+      "neg_rate": 0.087,
+      "neg_rate_w": 0.1721
+    },
+    {
+      "date": "2026-10-01",
+      "n": 18,
+      "pos_rate": 0.1667,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-10-02",
+      "n": 18,
+      "pos_rate": 0.1667,
+      "neg_rate": 0.0556,
+      "neg_rate_w": 0.0895
+    },
+    {
+      "date": "2026-10-03",
+      "n": 14,
+      "pos_rate": 0.0714,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-10-04",
+      "n": 12,
+      "pos_rate": 0.5,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-10-05",
+      "n": 24,
+      "pos_rate": 0.125,
+      "neg_rate": 0.0833,
+      "neg_rate_w": 0.0339
+    },
+    {
+      "date": "2026-10-06",
+      "n": 18,
+      "pos_rate": 0.2222,
+      "neg_rate": 0.0556,
+      "neg_rate_w": 0.0255
+    },
+    {
+      "date": "2026-10-07",
+      "n": 22,
+      "pos_rate": 0.1364,
+      "neg_rate": 0.3636,
+      "neg_rate_w": 0.423
+    },
+    {
+      "date": "2026-10-08",
+      "n": 8,
+      "pos_rate": 0.125,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-10-09",
+      "n": 11,
+      "pos_rate": 0.2727,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-10-10",
+      "n": 2,
+      "pos_rate": 0.0,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-10-11",
+      "n": 14,
+      "pos_rate": 0.1429,
+      "neg_rate": 0.0714,
+      "neg_rate_w": 0.095
+    },
+    {
+      "date": "2026-10-12",
+      "n": 8,
+      "pos_rate": 0.25,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-10-13",
+      "n": 8,
+      "pos_rate": 0.125,
+      "neg_rate": 0.625,
+      "neg_rate_w": 0.653
+    },
+    {
+      "date": "2026-10-14",
+      "n": 4,
+      "pos_rate": 0.25,
+      "neg_rate": 0.25,
+      "neg_rate_w": 0.5737
+    },
+    {
+      "date": "2026-10-15",
+      "n": 6,
+      "pos_rate": 0.0,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-10-16",
+      "n": 7,
+      "pos_rate": 0.0,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-10-17",
+      "n": 9,
+      "pos_rate": 0.1111,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-10-18",
+      "n": 6,
+      "pos_rate": 0.1667,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-10-19",
+      "n": 8,
+      "pos_rate": 0.375,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-10-20",
+      "n": 12,
+      "pos_rate": 0.0833,
+      "neg_rate": 0.0833,
+      "neg_rate_w": 0.0862
+    },
+    {
+      "date": "2026-10-21",
+      "n": 15,
+      "pos_rate": 0.3333,
+      "neg_rate": 0.0667,
+      "neg_rate_w": 0.1134
+    },
+    {
+      "date": "2026-10-22",
+      "n": 15,
+      "pos_rate": 0.4,
+      "neg_rate": 0.2,
+      "neg_rate_w": 0.1823
+    },
+    {
+      "date": "2026-10-23",
+      "n": 8,
+      "pos_rate": 0.375,
+      "neg_rate": 0.25,
+      "neg_rate_w": 0.3513
+    },
+    {
+      "date": "2026-10-24",
+      "n": 17,
+      "pos_rate": 0.2941,
+      "neg_rate": 0.1176,
+      "neg_rate_w": 0.1086
+    },
+    {
+      "date": "2026-10-25",
+      "n": 25,
+      "pos_rate": 0.36,
+      "neg_rate": 0.08,
+      "neg_rate_w": 0.0624
+    },
+    {
+      "date": "2026-10-26",
+      "n": 13,
+      "pos_rate": 0.1538,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-10-27",
+      "n": 4,
+      "pos_rate": 0.0,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-10-28",
+      "n": 2,
+      "pos_rate": 0.0,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-10-29",
+      "n": 9,
+      "pos_rate": 0.2222,
+      "neg_rate": 0.2222,
+      "neg_rate_w": 0.2585
+    },
+    {
+      "date": "2026-10-30",
+      "n": 7,
+      "pos_rate": 0.4286,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-10-31",
+      "n": 3,
+      "pos_rate": 0.0,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-11-01",
+      "n": 8,
+      "pos_rate": 0.0,
+      "neg_rate": 0.125,
+      "neg_rate_w": 0.262
+    },
+    {
+      "date": "2026-11-02",
+      "n": 3,
+      "pos_rate": 0.6667,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-11-03",
+      "n": 3,
+      "pos_rate": 0.3333,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-11-04",
+      "n": 2,
+      "pos_rate": 0.0,
+      "neg_rate": 1.0,
+      "neg_rate_w": 1.0
+    },
+    {
+      "date": "2026-11-05",
+      "n": 4,
+      "pos_rate": 0.0,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-11-06",
+      "n": 14,
+      "pos_rate": 0.2857,
+      "neg_rate": 0.0714,
+      "neg_rate_w": 0.2044
+    },
+    {
+      "date": "2026-11-07",
+      "n": 5,
+      "pos_rate": 0.2,
+      "neg_rate": 0.2,
+      "neg_rate_w": 0.1472
+    },
+    {
+      "date": "2026-11-08",
+      "n": 13,
+      "pos_rate": 0.2308,
+      "neg_rate": 0.0769,
+      "neg_rate_w": 0.1862
+    },
+    {
+      "date": "2026-11-09",
+      "n": 10,
+      "pos_rate": 0.0,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-11-10",
+      "n": 15,
+      "pos_rate": 0.2667,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    },
+    {
+      "date": "2026-11-11",
+      "n": 1,
+      "pos_rate": 0.0,
+      "neg_rate": 0.0,
+      "neg_rate_w": 0.0
+    }
+  ],
+  "n_demand": 18,
+  "demand_clusters": [
+    {
+      "label": "帮忙点赞提升等级",
+      "keywords": [
+        "帮忙",
+        "提升",
+        "点赞",
+        "等级"
+      ],
+      "n": 2,
+      "examples": [
+        "帮忙点赞提升等级",
+        "帮忙点赞提升等级"
+      ]
+    },
+    {
+      "label": "低金自动玩家等实测后再决定是否抽取真珠",
+      "keywords": [
+        "决定",
+        "实测",
+        "真珠",
+        "自动",
+        "抽取",
+        "是否"
+      ],
+      "n": 1,
+      "examples": [
+        "低金自动玩家等实测后再决定是否抽取真珠"
+      ]
+    },
+    {
+      "label": "提升真珠的应急治疗与高压环境保人能力",
+      "keywords": [
+        "环境",
+        "应急",
+        "高压",
+        "真珠",
+        "治疗",
+        "提升"
+      ],
+      "n": 1,
+      "examples": [
+        "提升真珠的应急治疗与高压环境保人能力"
+      ]
+    },
+    {
+      "label": "解答真珠在绯英队的拉条时机与遗器选择",
+      "keywords": [
+        "遗器",
+        "时机",
+        "拉条",
+        "选择",
+        "真珠",
+        "英队"
+      ],
+      "n": 1,
+      "examples": [
+        "解答真珠在绯英队的拉条时机与遗器选择"
+      ]
+    },
+    {
+      "label": "提升真珠对火花单核队伍的辅助效果",
+      "keywords": [
+        "队伍",
+        "辅助",
+        "真珠",
+        "火花",
+        "提升",
+        "单核"
+      ],
+      "n": 1,
+      "examples": [
+        "提升真珠对火花单核队伍的辅助效果"
+      ]
+    }
+  ],
+  "demand_method": "tfidf",
+  "content_types": {
+    "count": {
+      "攻略": 102,
+      "求助": 60,
+      "记录晒": 108,
+      "态度": 247,
+      "资讯": 14,
+      "二创": 12,
+      "考据": 9
+    },
+    "sentiment": {
+      "攻略": {
+        "positive": 35,
+        "neutral": 62,
+        "negative": 5
+      },
+      "求助": {
+        "positive": 14,
+        "neutral": 33,
+        "negative": 13
+      },
+      "记录晒": {
+        "positive": 24,
+        "neutral": 77,
+        "negative": 7
+      },
+      "态度": {
+        "negative": 22,
+        "neutral": 191,
+        "positive": 34
+      },
+      "资讯": {
+        "positive": 3,
+        "neutral": 10,
+        "negative": 1
+      },
+      "二创": {
+        "positive": 8,
+        "neutral": 4
+      },
+      "考据": {
+        "positive": 2,
+        "neutral": 7
+      }
+    }
+  }
+}

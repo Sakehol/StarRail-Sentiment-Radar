@@ -1,0 +1,1128 @@
+{
+  "v1.1_rule__sentiment": {
+    "accuracy": 0.6111,
+    "macro_f1": 0.4167,
+    "per_class": {
+      "positive": {
+        "precision": 0.3333,
+        "recall": 0.1053,
+        "f1": 0.16,
+        "support": 19
+      },
+      "neutral": {
+        "precision": 0.6622,
+        "recall": 0.8448,
+        "f1": 0.7424,
+        "support": 58
+      },
+      "negative": {
+        "precision": 0.4,
+        "recall": 0.3077,
+        "f1": 0.3478,
+        "support": 13
+      }
+    },
+    "macro_f1_present": 0.4167,
+    "confusion": {
+      "labels": [
+        "positive",
+        "neutral",
+        "negative"
+      ],
+      "matrix": [
+        [
+          2,
+          16,
+          1
+        ],
+        [
+          4,
+          49,
+          5
+        ],
+        [
+          0,
+          9,
+          4
+        ]
+      ]
+    },
+    "n": 90,
+    "task": "sentiment",
+    "label_dist": {
+      "neutral": 58,
+      "positive": 19,
+      "negative": 13
+    }
+  },
+  "v1.1_rule__theme": {
+    "accuracy": 0.3667,
+    "macro_f1": 0.3345,
+    "per_class": {
+      "角色强度": {
+        "precision": 0.4444,
+        "recall": 0.4444,
+        "f1": 0.4444,
+        "support": 9
+      },
+      "抽卡付费": {
+        "precision": 0.4,
+        "recall": 0.2222,
+        "f1": 0.2857,
+        "support": 9
+      },
+      "剧情叙事": {
+        "precision": 0.5556,
+        "recall": 0.5,
+        "f1": 0.5263,
+        "support": 10
+      },
+      "活动福利": {
+        "precision": 0.4286,
+        "recall": 0.2308,
+        "f1": 0.3,
+        "support": 13
+      },
+      "版本节奏": {
+        "precision": 0.2857,
+        "recall": 0.3333,
+        "f1": 0.3077,
+        "support": 6
+      },
+      "玩法系统": {
+        "precision": 0.3333,
+        "recall": 0.1111,
+        "f1": 0.1667,
+        "support": 18
+      },
+      "性能BUG": {
+        "precision": 1.0,
+        "recall": 0.3333,
+        "f1": 0.5,
+        "support": 3
+      },
+      "美术角色": {
+        "precision": 0.6667,
+        "recall": 0.2857,
+        "f1": 0.4,
+        "support": 7
+      },
+      "运营服务": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "其他": {
+        "precision": 0.2791,
+        "recall": 0.8,
+        "f1": 0.4138,
+        "support": 15
+      }
+    },
+    "macro_f1_present": 0.3716,
+    "confusion": {
+      "labels": [
+        "角色强度",
+        "抽卡付费",
+        "剧情叙事",
+        "活动福利",
+        "版本节奏",
+        "玩法系统",
+        "性能BUG",
+        "美术角色",
+        "运营服务",
+        "其他"
+      ],
+      "matrix": [
+        [
+          4,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          5,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          0,
+          3,
+          1,
+          3,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          2,
+          1,
+          3,
+          1,
+          1,
+          2,
+          0,
+          0,
+          0,
+          8
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    "n": 90,
+    "task": "theme",
+    "label_dist": {
+      "角色强度": 9,
+      "玩法系统": 18,
+      "活动福利": 13,
+      "剧情叙事": 10,
+      "美术角色": 7,
+      "版本节奏": 6,
+      "其他": 15,
+      "抽卡付费": 9,
+      "性能BUG": 3
+    }
+  },
+  "v3.0_llm_fewshot__sentiment": {
+    "accuracy": 0.7,
+    "macro_f1": 0.6865,
+    "per_class": {
+      "positive": {
+        "precision": 0.5152,
+        "recall": 0.8947,
+        "f1": 0.6538,
+        "support": 19
+      },
+      "neutral": {
+        "precision": 1.0,
+        "recall": 0.5862,
+        "f1": 0.7391,
+        "support": 58
+      },
+      "negative": {
+        "precision": 0.5217,
+        "recall": 0.9231,
+        "f1": 0.6667,
+        "support": 13
+      }
+    },
+    "macro_f1_present": 0.6865,
+    "confusion": {
+      "labels": [
+        "positive",
+        "neutral",
+        "negative"
+      ],
+      "matrix": [
+        [
+          17,
+          0,
+          2
+        ],
+        [
+          15,
+          34,
+          9
+        ],
+        [
+          1,
+          0,
+          12
+        ]
+      ]
+    },
+    "n": 90,
+    "task": "sentiment",
+    "label_dist": {
+      "neutral": 58,
+      "positive": 19,
+      "negative": 13
+    }
+  },
+  "v3.0_llm_fewshot__theme": {
+    "accuracy": 0.3111,
+    "macro_f1": 0.2077,
+    "per_class": {
+      "角色强度": {
+        "precision": 0.5,
+        "recall": 0.3333,
+        "f1": 0.4,
+        "support": 9
+      },
+      "抽卡付费": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 9
+      },
+      "剧情叙事": {
+        "precision": 0.9091,
+        "recall": 1.0,
+        "f1": 0.9524,
+        "support": 10
+      },
+      "活动福利": {
+        "precision": 0.5,
+        "recall": 0.0769,
+        "f1": 0.1333,
+        "support": 13
+      },
+      "版本节奏": {
+        "precision": 1.0,
+        "recall": 0.1667,
+        "f1": 0.2857,
+        "support": 6
+      },
+      "玩法系统": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 18
+      },
+      "性能BUG": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3
+      },
+      "美术角色": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 7
+      },
+      "运营服务": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "其他": {
+        "precision": 0.1857,
+        "recall": 0.8667,
+        "f1": 0.3059,
+        "support": 15
+      }
+    },
+    "macro_f1_present": 0.2308,
+    "confusion": {
+      "labels": [
+        "角色强度",
+        "抽卡付费",
+        "剧情叙事",
+        "活动福利",
+        "版本节奏",
+        "玩法系统",
+        "性能BUG",
+        "美术角色",
+        "运营服务",
+        "其他"
+      ],
+      "matrix": [
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8
+        ],
+        [
+          0,
+          0,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          17
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          13
+        ]
+      ]
+    },
+    "n": 90,
+    "task": "theme",
+    "label_dist": {
+      "角色强度": 9,
+      "玩法系统": 18,
+      "活动福利": 13,
+      "剧情叙事": 10,
+      "美术角色": 7,
+      "版本节奏": 6,
+      "其他": 15,
+      "抽卡付费": 9,
+      "性能BUG": 3
+    }
+  },
+  "v3.4_llm+rules__sentiment": {
+    "accuracy": 0.7,
+    "macro_f1": 0.6865,
+    "per_class": {
+      "positive": {
+        "precision": 0.5152,
+        "recall": 0.8947,
+        "f1": 0.6538,
+        "support": 19
+      },
+      "neutral": {
+        "precision": 1.0,
+        "recall": 0.5862,
+        "f1": 0.7391,
+        "support": 58
+      },
+      "negative": {
+        "precision": 0.5217,
+        "recall": 0.9231,
+        "f1": 0.6667,
+        "support": 13
+      }
+    },
+    "macro_f1_present": 0.6865,
+    "confusion": {
+      "labels": [
+        "positive",
+        "neutral",
+        "negative"
+      ],
+      "matrix": [
+        [
+          17,
+          0,
+          2
+        ],
+        [
+          15,
+          34,
+          9
+        ],
+        [
+          1,
+          0,
+          12
+        ]
+      ]
+    },
+    "n": 90,
+    "task": "sentiment",
+    "label_dist": {
+      "neutral": 58,
+      "positive": 19,
+      "negative": 13
+    }
+  },
+  "v3.4_llm+rules__theme": {
+    "accuracy": 0.4,
+    "macro_f1": 0.33,
+    "per_class": {
+      "角色强度": {
+        "precision": 0.5556,
+        "recall": 0.5556,
+        "f1": 0.5556,
+        "support": 9
+      },
+      "抽卡付费": {
+        "precision": 1.0,
+        "recall": 0.3333,
+        "f1": 0.5,
+        "support": 9
+      },
+      "剧情叙事": {
+        "precision": 0.8333,
+        "recall": 1.0,
+        "f1": 0.9091,
+        "support": 10
+      },
+      "活动福利": {
+        "precision": 0.5,
+        "recall": 0.0769,
+        "f1": 0.1333,
+        "support": 13
+      },
+      "版本节奏": {
+        "precision": 1.0,
+        "recall": 0.3333,
+        "f1": 0.5,
+        "support": 6
+      },
+      "玩法系统": {
+        "precision": 0.25,
+        "recall": 0.0556,
+        "f1": 0.0909,
+        "support": 18
+      },
+      "性能BUG": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3
+      },
+      "美术角色": {
+        "precision": 1.0,
+        "recall": 0.1429,
+        "f1": 0.25,
+        "support": 7
+      },
+      "运营服务": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "其他": {
+        "precision": 0.2281,
+        "recall": 0.8667,
+        "f1": 0.3611,
+        "support": 15
+      }
+    },
+    "macro_f1_present": 0.3667,
+    "confusion": {
+      "labels": [
+        "角色强度",
+        "抽卡付费",
+        "剧情叙事",
+        "活动福利",
+        "版本节奏",
+        "玩法系统",
+        "性能BUG",
+        "美术角色",
+        "运营服务",
+        "其他"
+      ],
+      "matrix": [
+        [
+          5,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          0,
+          0,
+          0,
+          9
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          15
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          13
+        ]
+      ]
+    },
+    "n": 90,
+    "task": "theme",
+    "label_dist": {
+      "角色强度": 9,
+      "玩法系统": 18,
+      "活动福利": 13,
+      "剧情叙事": 10,
+      "美术角色": 7,
+      "版本节奏": 6,
+      "其他": 15,
+      "抽卡付费": 9,
+      "性能BUG": 3
+    }
+  },
+  "_attitude_only": {
+    "n": 31,
+    "theme": {
+      "v1.1_rule": {
+        "accuracy": 0.4194,
+        "macro_f1_present": 0.4481,
+        "n": 31
+      },
+      "v3.0_llm_fewshot": {
+        "accuracy": 0.2903,
+        "macro_f1_present": 0.2063,
+        "n": 31
+      },
+      "v3.4_llm+rules": {
+        "accuracy": 0.5484,
+        "macro_f1_present": 0.4877,
+        "n": 31
+      }
+    }
+  },
+  "_badcase_v3": [
+    {
+      "item_id": "post:79715719",
+      "kind": "post",
+      "text": "「4.7黄泉奇缘星魂加强攻略」关于遗器配装及队友选择的简单讨。「4.7黄泉奇缘星魂加强攻略」关于遗器配装及队友选择的简单讨\n第一次做这种类型的视频喵，菜菜的。玻璃心轻点骂",
+      "gold": {
+        "sentiment": "neutral",
+        "theme": "角色强度"
+      },
+      "pred": {
+        "sentiment": "neutral",
+        "theme": "其他",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "post:79503316",
+      "kind": "post",
+      "text": "星穹铁道4.7版本，7个浮脂溯源解密攻略。星穹铁道4.7版本，7个浮脂溯源解密攻略\n大家好呀，这里是祈鸢，本期给大家带来的是，二相乐园—4.7版本点星船/瞬息欢愉这2个地图，全部7个浮脂溯源的解密攻略\n注意事项：\n（1）点星船地图共有4个浮脂溯源\n（2）瞬息欢愉地图共有3个浮脂溯源\n（3）「浮脂溯源」世界的额外宝箱（银河游轮，生态马戏，人间喜剧）就一起写了。放在最后，解密的入口在【瞬息欢愉】右边",
+      "gold": {
+        "sentiment": "neutral",
+        "theme": "玩法系统"
+      },
+      "pred": {
+        "sentiment": "neutral",
+        "theme": "其他",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "post:79602627",
+      "kind": "post",
+      "text": "成名之路5 全试用双s 一镜到底。成名之路5 全试用双s 一镜到底\n照抄就行\n非常简单",
+      "gold": {
+        "sentiment": "positive",
+        "theme": "活动福利"
+      },
+      "pred": {
+        "sentiment": "positive",
+        "theme": "其他",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "comment:2122321570804535296",
+      "kind": "comment",
+      "text": "啊哈的实际建模为什么和抽卡界面立绘及其他部分立绘不一样？？\n我需要立绘里的啊哈",
+      "gold": {
+        "sentiment": "negative",
+        "theme": "美术角色"
+      },
+      "pred": {
+        "sentiment": "negative",
+        "theme": "其他",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "comment:2120292595543937024",
+      "kind": "comment",
+      "text": "开门 我要玩币战",
+      "gold": {
+        "sentiment": "neutral",
+        "theme": "版本节奏"
+      },
+      "pred": {
+        "sentiment": "negative",
+        "theme": "其他",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "comment:2127586717805432832",
+      "kind": "comment",
+      "text": "666崩铁你做人知道可以",
+      "gold": {
+        "sentiment": "positive",
+        "theme": "其他"
+      },
+      "pred": {
+        "sentiment": "negative",
+        "theme": "其他",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "comment:2121457739764551680",
+      "kind": "comment",
+      "text": "请看，群星沉默不语，但神说，要有一一笑声！！！_(虚照 阿哈)_(虚照 阿哈)_(虚照 阿哈)",
+      "gold": {
+        "sentiment": "neutral",
+        "theme": "剧情叙事"
+      },
+      "pred": {
+        "sentiment": "positive",
+        "theme": "剧情叙事",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "post:79648415",
+      "kind": "post",
+      "text": "群星乐透设计者你究竟是何方神圣。群星乐透设计者你究竟是何方神圣\n对阿哈无感，但是被阿哈的皮肤迷的不要不要的。。。从头到尾都好好看。。我从早欣赏到晚",
+      "gold": {
+        "sentiment": "positive",
+        "theme": "美术角色"
+      },
+      "pred": {
+        "sentiment": "positive",
+        "theme": "其他",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "post:79649458",
+      "kind": "post",
+      "text": "成名之路全SS奖章。成名之路全SS奖章\n本来想找帮帮，结果发现找不到\n \n没办法，只能看着攻略一个个自己凹了。\n\n第一关是最难的，用狼尊，狼尊这角色我根本就玩不懂。\n跟着攻略抄半天也抄不明白\n结果最后也总算是压线过了。\n \n第二关是最简单的\n记忆队也是最简单的，基本上全自动就直接过了。\n \n第三关的话是倒数第二难的\n跟着攻略用英子三拐一也是过了。\n \n第四关算是第二简单的。\n用姬子启行也是三拐一，",
+      "gold": {
+        "sentiment": "neutral",
+        "theme": "活动福利"
+      },
+      "pred": {
+        "sentiment": "positive",
+        "theme": "其他",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "post:79492320",
+      "kind": "post",
+      "text": "关于奇库寻遗昔涟定向建议。关于奇库寻遗昔涟定向建议\n先放成果:衣服鞋绳均由奇库寻遗获得，其中衣服为上限9词。\n\n逻辑:活动保底2有效，因此尽可能缩小有效词条数，使其余2个有效词条不被判定。该活动只追求胚子即可，后续通过骰子等道具重投，直接获得成品概率极低。\n（例:系统判定有效生命速度，双爆非有效，出现实际3+有效词条概率较大）\n\n昔涟实际有效:生速双暴\n爆伤/生命衣+生命/速度鞋+冰伤球+生命绳\n",
+      "gold": {
+        "sentiment": "neutral",
+        "theme": "玩法系统"
+      },
+      "pred": {
+        "sentiment": "neutral",
+        "theme": "其他",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "comment:2120854195021189120",
+      "kind": "comment",
+      "text": "我才多久没玩啊，剧情都干到这了_(长夜月 警告)",
+      "gold": {
+        "sentiment": "neutral",
+        "theme": "剧情叙事"
+      },
+      "pred": {
+        "sentiment": "negative",
+        "theme": "剧情叙事",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "post:80069562",
+      "kind": "post",
+      "text": "原来阿哈给的幻月游戏羁绊奖励中是不算的嘛。原来阿哈给的幻月游戏羁绊奖励中是不算的嘛\n阿哈真没面子╥﹏╥\n 这局运气比较好，这是第二次弄到三星翡翠了，想着正好把奖励中的羁绊清了，阿哈可以给每个人额外上一个幻月游戏羁绊，傻傻的以为这样可以清掉多余的幻月羁绊角色给其他羁绊凑，然后沉浸在凑完了剩余羁绊的喜悦中_(阿姬开心)\n 打完后看这个界面幻月羁绊的数量天塌了_(虚照 搞砸)\n 再查看奖励中确实没有完成",
+      "gold": {
+        "sentiment": "negative",
+        "theme": "玩法系统"
+      },
+      "pred": {
+        "sentiment": "negative",
+        "theme": "其他",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "post:79746598",
+      "kind": "post",
+      "text": "严肃备战新版本。严肃备战新版本\n_(偶像姬-鸽子)",
+      "gold": {
+        "sentiment": "neutral",
+        "theme": "版本节奏"
+      },
+      "pred": {
+        "sentiment": "positive",
+        "theme": "版本节奏",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "post:79764999",
+      "kind": "post",
+      "text": "星穹铁道新版本4.7，最佳的入场时机！新手有福了。星穹铁道新版本4.7，最佳的入场时机！新手有福了\n星穹铁道新版本4.7，最佳的入场时机！新手有福了",
+      "gold": {
+        "sentiment": "positive",
+        "theme": "版本节奏"
+      },
+      "pred": {
+        "sentiment": "positive",
+        "theme": "其他",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "comment:2120526316681105408",
+      "kind": "comment",
+      "text": "我没花火没千冶刃没黄泉没景元，除了饮月好像也没其他选择了",
+      "gold": {
+        "sentiment": "neutral",
+        "theme": "角色强度"
+      },
+      "pred": {
+        "sentiment": "neutral",
+        "theme": "其他",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "comment:2128141163282378752",
+      "kind": "comment",
+      "text": "_(星谷米游姬-送花花)_(星谷米游姬-送花花)_(星谷米游姬-送花花)",
+      "gold": {
+        "sentiment": "neutral",
+        "theme": "其他"
+      },
+      "pred": {
+        "sentiment": "positive",
+        "theme": "其他",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "comment:2121455570145447936",
+      "kind": "comment",
+      "text": "意气风发啊，外公",
+      "gold": {
+        "sentiment": "neutral",
+        "theme": "其他"
+      },
+      "pred": {
+        "sentiment": "positive",
+        "theme": "剧情叙事",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "comment:2121904279625404416",
+      "kind": "comment",
+      "text": "三抽出，第一抽还是免费的",
+      "gold": {
+        "sentiment": "positive",
+        "theme": "抽卡付费"
+      },
+      "pred": {
+        "sentiment": "positive",
+        "theme": "其他",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "comment:2128180436377260032",
+      "kind": "comment",
+      "text": "大人穿小孩衣服",
+      "gold": {
+        "sentiment": "neutral",
+        "theme": "美术角色"
+      },
+      "pred": {
+        "sentiment": "negative",
+        "theme": "其他",
+        "method": "llm:v3.0"
+      }
+    },
+    {
+      "item_id": "comment:2120417801341579264",
+      "kind": "comment",
+      "text": "银狼队我用了你推荐的，没打过剧情BOSS，把火花换成爻光才打过的，手操还是太难了_(阿姬倒地)",
+      "gold": {
+        "sentiment": "negative",
+        "theme": "角色强度"
+      },
+      "pred": {
+        "sentiment": "negative",
+        "theme": "其他",
+        "method": "llm:v3.0"
+      }
+    }
+  ],
+  "_v20_skip": "HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 100 replies a day pe",
+  "_meta": {
+    "gold_n": 90,
+    "version": "4.7",
+    "gold_file": "eval/gold_manual.json",
+    "labeled_by": "作者人工逐条标注",
+    "note": "sentiment 3 类；theme 10 类；macro_f1 含全部类别，macro_f1_present 只含金标出现的类别"
+  }
+}

@@ -1,0 +1,32 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- 运行时产物 ----
+# SQLite 数据库（约 6 MB，可完全用 run_collect 重新生成）
+data/*.db
+data/*.db-journal
+data/*.db-wal
+
+# 运行日志
+logs/*.log
+
+# 一次性调试/探测脚本与临时目录
+_smoke/
+_probe/
+_patch_*.py
+_smoke_*.py
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 编辑器 ----
+.idea/
+.vscode/
+*.swp

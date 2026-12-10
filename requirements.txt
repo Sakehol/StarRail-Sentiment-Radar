@@ -1,0 +1,8 @@
+# 星穹舆情雷达 · 运行依赖
+# Python >= 3.9
+
+requests>=2.28
+matplotlib>=3.7
+jieba>=0.42          # 中文分词（诉求聚类、词云）
+wordcloud>=1.9       # 负面词云；未安装时自动退化为 Top15 横条图
+markdown>=3.4        # Markdown -> HTML 渲染
